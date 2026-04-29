@@ -1,9 +1,9 @@
 <?php
 // Definindo os dados de conexão com o banco MySQL
-$host = "localhost";
-$banco = "banco_de_dados";
-$usuario = "root";
-$senha = "";
+$host = "sql300.infinityfree.com";
+$banco = "if0_41665114_meubanco";
+$usuario = "if0_41665114";
+$senha = "dHuijlS4GUU";
 
 try {
     // Criando uma instância PDO para conectar ao banco MySQL
